@@ -105,6 +105,18 @@ footer {
     .title_image {
         width: 55vw;
     }
+
+    .block h1 {
+        margin-bottom: 0;
+    }
+
+    .block h1 + p {
+        margin-top: 0;
+    }
+
+    section.block > br:first-child {
+        display: none;
+    }
 }
 
 @media screen and (max-height: 460px) {
@@ -128,6 +140,8 @@ footer {
     }
 }
 
-.block:last-child {
-    padding-bottom: 0;
+@media screen and (min-width: 601px) {
+    .block:last-child {
+        padding-bottom: 0;
+    }
 }
