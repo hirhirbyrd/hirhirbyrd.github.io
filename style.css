@@ -128,6 +128,17 @@ footer {
     }
 }
 
+@media screen and (max-width: 600px) and (orientation: portrait) {
+    body {
+        --mobile-offset: 32px;
+        background-position-y: calc(2vh + 15px - var(--mobile-offset));
+    }
+
+    .block {
+        top: calc(350px - var(--mobile-offset));
+    }
+}
+
 @media screen and (max-height: 460px) {
 
     .block {
