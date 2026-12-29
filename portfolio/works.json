@@ -1,0 +1,191 @@
+[
+    {
+        "title": "バーチャルマーケット2026 Summer",
+        "priority": false,
+        "category": "企業制作",
+        "images": [
+            "vket-2026-summer-1.webp",
+            "vket-2026-summer-2.webp",
+            "vket-2026-summer-3.webp",
+            "vket-2026-summer-4.webp"
+        ],
+        "description": "株式会社HIKKYによる世界最大のVRイベント。2026年7月開催。\nhttps://vket.com/lp/2026Summer\n\n以下を担当しました。\n＊一般出展ワールド\n・SKY PARK-Renew SNSギミック改修：VRCカメラを用いた被写体検知システム\n・The Alter Vista: Focus 表紙撮影ギミック改修：自動ポーズシステムなど、CPF対応監修\n・コクーン水族美術館、アーグデーラ、SKY PARK、Alter Vistaのデータ移植\n・エントランスのQuest対応作業（一部）\n\n＊企業出展ワールド\n・青山商事 ヒーローショー ギミック制作\n・フェイスウィン うまい棒ワールド・アバターギミック制作\n・各企業ブースの描画負荷・容量削減など\n\nまた同時開催のVketReal 2026 Summerにおける下記ギミックも一部担当しました。\n・VketRealOnline クッキーコネクト"
+    },
+    {
+        "title": "バーチャルマーケット2025 Winter",
+        "priority": false,
+        "category": "企業制作",
+        "images": [
+            "vket-2025-winter-1.webp",
+            "vket-2025-winter-2.webp",
+            "vket-2025-winter-3.webp",
+            "vket-2025-winter-4.webp"
+        ],
+        "description": "株式会社HIKKYによる世界最大のVRイベント。2025年12月開催。\nhttps://vket.com/lp/2025Winter\n\n以下を担当しました。\n＊一般出展ワールド\n・VketPlaza -Quest Mode- \n　データ移植・最適化、ギミック調整、出展物配置\n・Vketフォーミュラ.3879 グランドファイナル！ \n　データ移植、NPC実装、ランキングボードギミック\n・架空植物園エクソプラント -秋- データ移植、効果音ギミック\n・Parareal Central Gates of Beginnings Quest対応\n・Vketラウンジ用ギミック各種\n\n＊企業出展ワールド\n・パラリアル新宿 モノレールギミック、観光案内ギミック\n・静岡県「びゅうお」ゲームギミック\n・焼津市 怪談探しゲームギミック"
+    },
+    {
+        "title": "『トロン：アレス』in VR Shibuya",
+        "priority": false,
+        "category": "企業制作",
+        "images": [
+            "tron-1.webp",
+            "tron-2.webp",
+            "tron-3.webp"
+        ],
+        "description": "株式会社HIKKY制作。ディズニー映画「トロン：アレス」をテーマとしたワールドです。\nhttps://x.com/Virtual_Market_/status/1968951646567735512\n\n以下を担当しました。\n・フォトギミック制作\n・スコアボードシステム制作\n・Quest対応"
+    },
+    {
+        "title": "Quest日本集会場",
+        "priority": true,
+        "category": "個人制作",
+        "images": [
+            "queshu-1.webp"
+        ],
+        "description": "2019年4月より個人制作にて運営開始、2024年より複数人チームでの運用中。\nQuest1・2時代のVRChatユーザーの「実家」として長年愛されています。\nhttps://vrchat.com/home/world/wrld_2eadff86-8d29-4697-a427-07010b491e0d\nhttps://queshu-official.github.io/"
+    },
+    {
+        "title": "Android・iOS定期イベントカレンダー Presented by Quest日本集会場",
+        "priority": true,
+        "category": "個人制作",
+        "images": [
+            "qevcal-1.webp"
+        ],
+        "description": "Android・iOS対応定期イベントを一覧表示できるカレンダーアセットです。2026年5月公開。\nUdonギミック制作、GA/GAS環境の構築、2Dデザイン作成など制作全般を担当しています。\n\nhttps://queshu.booth.pm/items/8281665"
+    },
+    {
+        "title": "バーチャルマーケット2025 Summer",
+        "priority": false,
+        "category": "企業制作",
+        "images": [
+            "vket-2025-summer-1.webp"
+        ],
+        "description": "株式会社HIKKYによる世界最大のVRイベント。2025年7月開催。\nhttps://vket.com/lp/2025Summer\n\n以下を担当しました。\n＊一般出展ワールド\n・復刻会場各種・ピクセリカのUnity作業周り\n・森聖街 ヤポプエト グライダーギミック\n・Sweet×2 Tea Party Rebake 体重計ギミック\n・Vketフォーミュラ.3879 NPC配置\n\n＊企業出展ワールド\n・パラリアルハワイ　ボートギミック　\n・ファクトリージャパン チラシ配りギミック\n・凸版印刷 冊子配りギミック\n・東京マルイ シューティングレンジゲームギミック\n・キヤノン 立体カメラギミック\n・浜松市 出世音頭ギミック、地図ピンギミック\n・山形県 フルーツカットゲームギミック\n\nまた同時開催のVketReal 2025 Summerにおける下記ギミックも担当しました。\n・東洋建設　鉄骨渡りゲームギミックの改修"
+    },
+    {
+        "title": "バーチャルマーケット2024 Winter / MusicVket6",
+        "priority": false,
+        "category": "企業制作",
+        "images": [
+            "vket-2024-winter-1.webp",
+            "vket-2024-winter-2.webp"
+        ],
+        "description": "株式会社HIKKYによる世界最大のVRイベント。2024年12月開催。\n\n以下を担当しました。\n＊一般出展ワールド\n・異世界マルシェ防衛戦線 NPC配置\n・Groove Ground GraffCity Quest移植\n・他Quest会場移植・最適化監修\n\n＊企業出展ワールド\n・パラリアルお台場 NPC設置・最終演出ギミック部\n・パラリアルラスベガス NPC設置・大小バーギミック\n・山形県 「ペロリン」ゲームギミック\n・サントリー 過去ギミックの改修\n・焼津市 過去ギミックの移植\n・マツダ 一部ギミックの制作\n\nまた、同時開催のMusicVket6に関してもワールドのQuest移植を担当しました。"
+    },
+    {
+        "title": "バーチャルマーケット2024 Summer",
+        "priority": false,
+        "category": "企業制作",
+        "images": [
+            "vket-2024-summer-1.webp",
+            "vket-2024-summer-2.webp",
+            "vket-2024-summer-3.webp",
+            "vket-2024-summer-4.webp",
+            "vket-2024-summer-5.webp"
+        ],
+        "description": "株式会社HIKKYによる世界最大のVRイベント。2024年7月開催。\n\n以下を担当しました。\n＊一般出展ワールド\n・The Alter Vista 写真撮影ギミックの制作（一部）\n・九龍帝国 捌番街  メッセージ浮かび上がるギミックの制作（一部）\n・各Quest会場 移植・最適化監修　\n\n＊企業出展ワールド\n・パラリアル横浜 Vketちゃんデートギミック\n・UUUM 「のばまん」ドリンクキャッチゲームギミック\n・花王(カインズ) チンアナゴゲームギミック\n・井上和彦 50周年記念ブース メガホンギミック\n\nまた同時開催のVketReal 2024 Summerにおける下記ギミックも担当しました。\n・東洋建設　鉄骨渡りゲームギミック"
+    },
+    {
+        "title": "バーチャルマーケット2023 Winter",
+        "priority": false,
+        "category": "企業制作",
+        "images": [
+            "vket-2023-winter-1.webp"
+        ],
+        "description": "株式会社HIKKYによる世界最大のVRイベント。2023年12月開催。\n\n以下を担当しました。\n＊一般出展ワールド\n・各Quest会場 最適化監修\n\n＊企業出展ワールド\n・カナヘイ ポーズ同期ギミック制作\n・サニパック トランポリンギミック制作\n・豊田市 ドローン組み立てギミック制作\n・BEENOS 飛行機ギミック制作"
+    },
+    {
+        "title": "バーチャルマーケット2023 Summer",
+        "priority": false,
+        "category": "企業制作",
+        "images": [
+            "vket-2023-summer-1.webp",
+            "vket-2023-summer-2.webp",
+            "vket-2023-summer-3.webp",
+            "vket-2023-summer-4.webp",
+            "vket-2023-summer-5.webp"
+        ],
+        "description": "株式会社HIKKYによる世界最大のVRイベント。2023年7月開催。\n\n以下を担当しました。\n＊VRChat一般出展ワールド\n・Quest会場3ワールド　移植・最適化\n・VketPlaza QuestMode 最適化部監修\n\n＊VRChat企業出展ワールド\n・JR福岡駅単独ワールド Quest移植対応\n\n＊VketCloudワールド\n・JVCケンウッド エントランス/イベントワールド各種実装\n・ロボットコンサルティング 多人数クイズゲームギミック\n・VketリアルグッズショップECワールド インゲーム側実装"
+    },
+    {
+        "title": "バーチャルマーケット2022 Winter",
+        "priority": false,
+        "category": "企業制作",
+        "images": [
+            "vket-2022-winter-1.webp",
+            "vket-2022-winter-2.webp",
+            "vket-2022-winter-3.webp",
+            "vket-2022-winter-4.webp",
+            "vket-2022-winter-5.webp"
+        ],
+        "description": "株式会社HIKKYによる世界最大のVRイベント。2022年12月開催。\n\n以下を担当しました。\n＊VRChat一般出展ワールド\n・Quest会場3ワールド 移植・最適化\n\n＊VRChat企業出展ワールド\n・企業会場３種 一部設営・ギミック実装等\n・えのぐ パーティクルライブQuest移植\n\n＊VketCloudワールド\n・アバターカルーセル 移植"
+    },
+    {
+        "title": "バーチャルマーケット2022 Summer",
+        "priority": false,
+        "category": "企業制作",
+        "images": [
+            "vket-2022-summer-1.webp",
+            "vket-2022-summer-2.webp",
+            "vket-2022-summer-3.webp",
+            "vket-2022-summer-4.webp",
+            "vket-2022-summer-5.webp"
+        ],
+        "description": "株式会社HIKKYによる世界最大のVRイベント。2022年8月開催。\n\n以下を担当しました。\n・Quest会場3ワールド　移植・最適化\n・パラリアル大阪・ニューヨーク　一部設営・動作確認等"
+    },
+    {
+        "title": "MusicVket4",
+        "priority": false,
+        "category": "企業制作",
+        "images": [
+            "musicvket4-1.webp"
+        ],
+        "description": "株式会社HIKKYによるメタバース上での音楽即売会。2022年6月開催。\nQuest対応およびVketCloud移植を担当しました。"
+    },
+    {
+        "title": "JR東日本 Virtual Akiba World",
+        "priority": false,
+        "category": "企業制作",
+        "images": [
+            "virtual-akiba-1.jpeg"
+        ],
+        "description": "株式会社HIKKY制作、JR東日本によるブラウザで来場可能なバーチャルプラットフォーム。\n2022年3月ローンチから2023年11月ごろまで制作に参加しました。\n\nhttps://prtimes.jp/main/html/rd/p/000000165.000034617.html"
+    },
+    {
+        "title": "バーチャルマーケット2021",
+        "priority": false,
+        "category": "企業制作",
+        "images": [
+            "vket-2021-1.webp",
+            "vket-2021-2.webp"
+        ],
+        "description": "VR法人HIKKYによる世界最大のVRイベント。2021年12月開催。\n\n以下を担当しました。\n・Quest会場3ワールド 移植・最適化\n・パラリアル秋葉原・渋谷 ポスターなど配置作業"
+    },
+    {
+        "title": "ComicVket2",
+        "priority": false,
+        "category": "企業制作",
+        "images": [
+            "comicvket2-1.webp",
+            "comicvket2-2.webp"
+        ],
+        "description": "VR法人HIKKYによるメタバース上での漫画即売会。2021年11月開催。\nQuest会場の移植を担当しました。"
+    },
+    {
+        "title": "バーチャルマーケット5",
+        "priority": false,
+        "category": "企業制作",
+        "images": [
+            "vket5-1.webp"
+        ],
+        "description": "VR法人HIKKYによる世界最大のVRイベント。2020年12月開催。\nQuest会場の配置・バリデーション等を担当しました。"
+    },
+    {
+        "title": "バーチャルマーケット3",
+        "priority": false,
+        "category": "企業制作",
+        "images": [
+            "vket3-1.webp"
+        ],
+        "description": "VR法人HIKKYによる世界最大のVRイベント。2019年9月開催。\n「あらさがし隊」として、各会場のデバッグをお手伝いさせていただきました。"
+    }
+]

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ja-JP">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&amp;family=M+PLUS+Rounded+1c:wght@400;700&amp;display=swap" rel="stylesheet">
+    <link href="../style.css" rel="stylesheet" />
+    <link href="portfolio.css" rel="stylesheet" />
+    <title>Portfolio | ヒルヒル / hirhirbyrd</title>
+    <meta name="description" content="ヒルヒルの制作実績。VRChatワールドのギミック制作やQuest対応など。">
+    <meta property="og:title" content="Portfolio | ヒルヒル / hirhirbyrd">
+    <meta property="og:image" content="https://hirhirbyrd.com/card.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <script src="portfolio.js" defer></script>
+</head>
+<body>
+    <div class="page">
+        <header>
+            <a href="../">
+                <picture>
+                    <source srcset="../hirhir_title.avif" type="image/avif">
+                    <img class="logo" src="../hirhir_title.png" alt="ヒルヒル / hirhirbyrd">
+                </picture>
+            </a>
+            <a href="../" class="back">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+                トップへ戻る
+            </a>
+        </header>
+        <main>
+            <h1>Portfolio<span>.</span></h1>
+            <p class="intro">主にVRChatワールドのギミックなどを作っています。</p>
+            <div class="toolbar">
+                <div id="filters" role="group" aria-label="作品の絞り込み"></div>
+                <span id="count" aria-live="polite"></span>
+            </div>
+            <div id="works"></div>
+            <noscript>作品の表示には JavaScript が必要です。</noscript>
+        </main>
+        <footer>
+            2026 ヒルヒル / hirhirbyrd ｜ アバター <a href="https://booth.pm/ja/items/2559783">ラスク by こまど</a>
+        </footer>
+    </div>
+
+    <template id="card">
+        <button class="work" type="button" aria-haspopup="dialog">
+            <span class="cover">
+                <img loading="lazy" alt="">
+                <span class="badge">
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <rect x="7" y="3" width="14" height="14" rx="2"/>
+                        <path d="M3 7v12a2 2 0 0 0 2 2h12"/>
+                    </svg>
+                    <span></span>
+                </span>
+            </span>
+            <span class="title"></span>
+        </button>
+    </template>
+
+    <dialog aria-labelledby="title">
+        <div class="detail">
+            <div class="heading">
+                <h2 id="title"></h2>
+                <button id="close" aria-label="閉じる" autofocus>
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg>
+                </button>
+            </div>
+            <div class="gallery">
+                <a id="original" target="_blank" rel="noopener" aria-label="画像を新しいタブで開く">
+                    <img id="photo" alt="">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 4h6v6m0-6-7 7M4 14v6h6m-6 0 7-7"/></svg>
+                </a>
+                <div id="controls">
+                    <button id="previous" aria-label="前の画像">
+                        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg>
+                    </button>
+                    <span id="position" aria-live="polite"></span>
+                    <button id="next" aria-label="次の画像">
+                        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg>
+                    </button>
+                </div>
+            </div>
+            <p id="description"></p>
+        </div>
+    </dialog>
+</body>
+</html>
