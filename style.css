@@ -22,6 +22,10 @@ a {
     font-weight: 700;
 }
 
+.portfolio-link {
+    top: 0.4em;
+}
+
 a:link {
     color: #a0c238;
     text-decoration: none;

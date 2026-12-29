@@ -57,7 +57,12 @@
         "priority": false,
         "category": "企業制作",
         "images": [
-            "vket-2025-summer-1.webp"
+            "vket-2025-summer-1.webp",
+            "vket-2025-summer-2.webp",
+            "vket-2025-summer-3.webp",
+            "vket-2025-summer-4.webp",
+            "vket-2025-summer-5.webp",
+            "vket-2025-summer-6.webp"
         ],
         "description": "株式会社HIKKYによる世界最大のVRイベント。2025年7月開催。\nhttps://vket.com/lp/2025Summer\n\n以下を担当しました。\n＊一般出展ワールド\n・復刻会場各種・ピクセリカのUnity作業周り\n・森聖街 ヤポプエト グライダーギミック\n・Sweet×2 Tea Party Rebake 体重計ギミック\n・Vketフォーミュラ.3879 NPC配置\n\n＊企業出展ワールド\n・パラリアルハワイ　ボートギミック　\n・ファクトリージャパン チラシ配りギミック\n・凸版印刷 冊子配りギミック\n・東京マルイ シューティングレンジゲームギミック\n・キヤノン 立体カメラギミック\n・浜松市 出世音頭ギミック、地図ピンギミック\n・山形県 フルーツカットゲームギミック\n\nまた同時開催のVketReal 2025 Summerにおける下記ギミックも担当しました。\n・東洋建設　鉄骨渡りゲームギミックの改修"
     },
@@ -67,7 +72,9 @@
         "category": "企業制作",
         "images": [
             "vket-2024-winter-1.webp",
-            "vket-2024-winter-2.webp"
+            "vket-2024-winter-2.webp",
+            "vket-2024-winter-3.webp",
+            "vket-2024-winter-4.webp"
         ],
         "description": "株式会社HIKKYによる世界最大のVRイベント。2024年12月開催。\n\n以下を担当しました。\n＊一般出展ワールド\n・異世界マルシェ防衛戦線 NPC配置\n・Groove Ground GraffCity Quest移植\n・他Quest会場移植・最適化監修\n\n＊企業出展ワールド\n・パラリアルお台場 NPC設置・最終演出ギミック部\n・パラリアルラスベガス NPC設置・大小バーギミック\n・山形県 「ペロリン」ゲームギミック\n・サントリー 過去ギミックの改修\n・焼津市 過去ギミックの移植\n・マツダ 一部ギミックの制作\n\nまた、同時開催のMusicVket6に関してもワールドのQuest移植を担当しました。"
     },
@@ -146,7 +153,7 @@
         "priority": false,
         "category": "企業制作",
         "images": [
-            "virtual-akiba-1.jpeg"
+            "virtual-akiba-1.webp"
         ],
         "description": "株式会社HIKKY制作、JR東日本によるブラウザで来場可能なバーチャルプラットフォーム。\n2022年3月ローンチから2023年11月ごろまで制作に参加しました。\n\nhttps://prtimes.jp/main/html/rd/p/000000165.000034617.html"
     },

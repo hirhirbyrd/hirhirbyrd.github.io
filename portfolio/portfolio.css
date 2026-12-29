@@ -48,12 +48,14 @@ svg {
 h1 {
     margin: 36px 0 8px;
     font-size: clamp(44px, 4.5vw, 72px);
-    font-weight: 800;
+    font-weight: 300;
     line-height: 1.12;
-    letter-spacing: -.035em;
+    letter-spacing: .01em;
 }
 
-h1 span, button:hover, .work:hover .title, #filters [aria-pressed="true"] {
+h1 .o { margin-inline: -.02em; }
+
+h1 .dot, button:hover, .work:hover .title, #filters [aria-pressed="true"] {
     color: var(--accent);
 }
 
