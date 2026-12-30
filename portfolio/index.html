@@ -24,9 +24,11 @@
     <div class="page">
         <header>
             <a href="../">
-                <picture>
-                    <source srcset="../hirhir_title.avif" type="image/avif">
-                    <img class="logo" src="../hirhir_title.png" alt="ヒルヒル / hirhirbyrd">
+                <picture class="title_image logo">
+                    <source srcset="../hirhir_title.svg" type="image/svg+xml">
+                    <source srcset="../hirhir_title.png" type="image/png">
+                    <img src="../hirhir_title.gif" alt="ヒルヒル / hirhirbyrd"
+                         onerror="this.parentElement.querySelector('source')?.remove()">
                 </picture>
             </a>
             <a href="../" class="back">

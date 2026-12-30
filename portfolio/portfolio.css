@@ -23,7 +23,7 @@ header, .toolbar, .heading {
 }
 
 .logo {
-    display: block;
+    position: static;
     width: 205px;
 }
 

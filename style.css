@@ -60,6 +60,27 @@ footer {
     top: 29px;
 }
 
+.title_image img {
+    display: block;
+    width: 100%;
+}
+
+/* 低密度の画面ではロゴを2倍で描画して輪郭の段差を抑える */
+@media screen and (resolution < 2dppx) {
+    .title_image {
+        aspect-ratio: 1544 / 520;
+        min-height: 0;
+        overflow: clip;
+    }
+
+    .title_image img {
+        width: 200%;
+        transform-origin: top left;
+        transform: scale(0.5);
+        will-change: transform;
+    }
+}
+
 @media screen and (max-width: 1366px) {
     body {
         background-position: right -158px top calc(2vh + 25px);

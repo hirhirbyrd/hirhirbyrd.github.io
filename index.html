@@ -26,10 +26,11 @@
 <body>
     <div class="block">
         <h1>
-            <picture>
-                <source srcset="hirhir_title.avif" type="image/avif">
+            <picture class="title_image">
+                <source srcset="hirhir_title.svg" type="image/svg+xml">
                 <source srcset="hirhir_title.png" type="image/png">
-                <img class="title_image" src="hirhir_title.gif" alt="ヒルヒル / hirhirbyrd">
+                <img src="hirhir_title.gif" alt="ヒルヒル / hirhirbyrd"
+                     onerror="this.parentElement.querySelector('source')?.remove()">
             </picture>
         </h1>
         <p>
