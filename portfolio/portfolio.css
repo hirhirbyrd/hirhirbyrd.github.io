@@ -63,7 +63,7 @@ h1 .dot, button:hover, .work:hover .title, #filters [aria-pressed="true"] {
     margin: 0;
     font-size: clamp(14px, 1.1vw, 17px);
     line-height: 1.7;
-    text-wrap: pretty;
+    white-space: nowrap;
 }
 
 button {
@@ -238,30 +238,34 @@ dialog button:hover { background: #ffffff10; }
 
 #description a { display: inline; }
 
-@media (max-width: 1150px) {
+@media (max-width: 800px), (max-width: 1150px) and (aspect-ratio > 4/3) {
     #works { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-@media (max-width: 800px) {
+/* 横縦比4:3まではキャラクターをヘッダーに収める */
+@media (max-width: 800px), (max-aspect-ratio: 4/3) {
     body {
         background-attachment: scroll;
-        background-size: 440px;
-        background-position: right -150px top 4px;
+        background-size: min(82vw, 510px);
+        background-position: right max(-28vw, -174px) top 4px;
     }
     .page {
         width: 100%;
         margin: 0;
         padding: 28px 5vw;
-        background: linear-gradient(transparent 165px, #333 310px);
+        background: linear-gradient(transparent 185px, #333 280px);
     }
     header {
         flex-direction: column;
         align-items: flex-start;
     }
     .logo { width: min(37vw, 180px); }
-    h1 { margin-top: 42px; }
-    .intro { max-width: 60%; }
-    .toolbar { margin-top: 30px; }
+    h1 { margin-top: 30px; }
+    .intro { text-shadow: 0 1px 4px #222; }
+    .toolbar { margin-top: 20px; }
+}
+
+@media (max-width: 800px) {
     #filters { gap: 0 16px; }
     #photo { height: auto; max-height: 58dvh; }
 }
@@ -271,10 +275,13 @@ dialog button:hover { background: #ffffff10; }
         background-size: 74vw;
         background-position: right -25vw top 10px;
     }
-    .page { background: linear-gradient(transparent 32vw, #333 61vw); }
-    h1 { font-size: 10vw; margin-top: 9vw; }
-    .intro { max-width: none; margin-top: 16px; font-size: 13px; }
-    .toolbar { margin: 16px 0; font-size: 13px; }
+    .page {
+        padding-top: 20px;
+        background: linear-gradient(transparent 32vw, #333 48vw);
+    }
+    h1 { font-size: 10vw; margin-top: 2.5vw; }
+    .intro { font-size: min(13px, 3.4vw); }
+    .toolbar { margin: 2px 0 16px; font-size: 13px; }
     #filters { gap: 0 10px; }
     #works { gap: 20px 12px; }
     .work { font-size: 13px; }
