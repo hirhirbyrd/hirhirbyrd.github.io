@@ -273,7 +273,7 @@ dialog button:hover { background: #ffffff10; }
 @media (max-width: 540px) {
     body {
         background-size: 74vw;
-        background-position: right -25vw top 10px;
+        background-position: right -29vw top 10px;
     }
     .page {
         padding-top: 20px;
